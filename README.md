@@ -1,5 +1,6 @@
 # HR-Attrition-Analytics-Dashboard-Excel
 Designed an interactive HR Analytics Dashboard in Excel to analyse employee attrition trends, workforce demographics, and key HR metrics. Utilised data cleaning, transformation, Pivot Tables, KPI tracking, and dynamic visualizations to uncover insights related to attrition, employee demographics, education, and job roles.
+<img width="929" height="405" alt="HR Anlysis Dashboard SS" src="https://github.com/user-attachments/assets/ca7402c0-7d61-4916-aa71-ce430030ab7c" />
 
 
 # Project Overview
